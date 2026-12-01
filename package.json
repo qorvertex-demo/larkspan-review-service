@@ -1,0 +1,19 @@
+{
+  "name": "review-service",
+  "version": "1.6.2",
+  "private": true,
+  "description": "Larkspan Outfitters product reviews",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "4.21.1",
+    "kafkajs": "2.2.4",
+    "mongoose": "8.8.2"
+  }
+}
