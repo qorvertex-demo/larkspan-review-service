@@ -5,7 +5,7 @@
 > **Larkspan Outfitters is a fictional company.** This repository is sample code
 > written for the QorVertex demo; the business, its people and its data are invented.
 
-Product reviews, in Node.js (Express, plain JavaScript) on MongoDB.
+Product reviews, in Node.js (Express 5, plain JavaScript) on MongoDB.
 
 | | |
 |---|---|
