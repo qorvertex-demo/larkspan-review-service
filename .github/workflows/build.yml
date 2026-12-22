@@ -1,0 +1,21 @@
+# Built (and deployed) by the platform team's shared pipeline; see
+# platform-pipelines. This file only says which service this is.
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  service:
+    uses: qorvertex-demo/larkspan-platform-pipelines/.github/workflows/service-build.yml@v4
+    with:
+      service: review-service
+      image: 111111111111.dkr.ecr.us-west-2.amazonaws.com/larkspan-review-service
+      registry: 111111111111.dkr.ecr.us-west-2.amazonaws.com
+      language: node
+    secrets: inherit
